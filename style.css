@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #ffb703;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffb703;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5") center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.hero-text {
+  color: white;
+  animation: fadeIn 2s;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #ffb703;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* About */
+.about, .menu, .gallery, .contact {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.about h2, .menu h2, .gallery h2, .contact h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Menu */
+.menu-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
